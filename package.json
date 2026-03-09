@@ -1,0 +1,20 @@
+{
+  "name": "notion-release-sync",
+  "version": "1.0.0",
+  "description": "Sync Release Date from a Notion Catalog data source into a Release Calendar data source.",
+  "type": "module",
+  "private": true,
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "sync": "node ./src/cli.js sync",
+    "webhook": "node ./src/cli.js webhook",
+    "doctor": "node ./src/cli.js doctor"
+  },
+  "dependencies": {
+    "@notionhq/client": "^5.11.1",
+    "dotenv": "^16.5.0",
+    "express": "^5.1.0"
+  }
+}
